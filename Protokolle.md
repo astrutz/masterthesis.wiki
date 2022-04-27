@@ -1,4 +1,4 @@
-## 27.04.22
+## 27.04.22: Ideensammlung
 
 ### Thema 1: Communication Hub
 
