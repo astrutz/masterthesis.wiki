@@ -11,7 +11,7 @@
 * Umsetzung an sich wird dann zeitlich kaum möglich sein
   * Außer: Spezifikation auf appsoluts-Einzelfall als Anwendungsproblem, dann aber ggf. keine fachliche Relevanz der Arbeit vorhanden    
   
-**→ Expose dazu schreiben mit appsoluts als konkreten Anwendungsfall**
+**→ Exposé dazu schreiben mit appsoluts als konkreten Anwendungsfall**
 
 ### Thema 2: Generierung von Liniennetzplänen
 
@@ -23,6 +23,21 @@
 
 ### Thema 3: Pay2Mail
 
-* Idee: Personen mit großen Mail-Eingang 
+* Idee: Personen mit hohem Mail-Eingang entlasten
+* Mails haben in den letzten Jahrzehnten ihren Charakter und wir den Umgang mit ihnen verändert
+* Mails bearbeiten dauert, für Absender ist nicht transparent wie hoch das Mail-Aufkommen ist
+* Lösung: Abgesendete Mail mittels Zahlung priorisieren können ("Pay2Win")
+* Ansehen was IMAP/POP3 clientseitig können und was man mit SMTP versenden kann
+* Entwicklung eines eigenen Systems, Vergleich mit Ticketsystemen und anderen Kommunikationswegen
+   
+**→ Thema mit Potenzial, Exposé dazu schreiben**
 
 ### Thema 4: Cranach-Meisterwerke in VR 
+* Meisterwerke (seine 100 besten Werke von insgesamt 3500) von Lucas Cranach erlebbar machen durch AR/VR/große Displays etc.
+* Explorative Arbeit
+  1. Was gibt es an digitaler Museumssoftware schon?
+  1. Wie ist die Datenlage im Cranach Digital Archive?
+* Bezüge zwischen den Werken soll klar werden
+* Showcase-Charakter, verschiedene Varianten der "Erlebbarkeit" sollen implementiert werden
+   
+**→ Aussortiert, zu vage und kein interessanter Anwendungsfall erkennbar**
