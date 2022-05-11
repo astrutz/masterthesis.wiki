@@ -1,3 +1,26 @@
+## 11.05.2022: Exposébesprechung
+* Generell funktionieren beide Themen aus seiner Sicht
+* Communication Hub
+  * auf Support von Firma angewiesen
+  * Wie sieht es mit personenbezogenen Daten aus? 
+  * Wissen die anderen Firmen, dass jemand "mithört"?
+  * Thema kann gut spezialisiert werden
+    * letztes Kapitel könnte Frage aufgreifen "Wie kann man die Lösung allgemeiner gestalten?"
+  * Information Extraction ist abschreckend
+  * Welche Kanäle bisher vorhanden? Wie kann man sie ohne neues System bündeln?
+* Pay2Mail
+  * Theoretischer Unterbau kann geschaffen werden
+    * Gibt es dazu schon Proposals/Standards?
+    * vgl. HTTP Status für Payment needed
+    * Protokoll ggf. selber konzipieren oder aufsetzem
+  * Grundaussage: E-Mails kosten Zeit
+    * Auch in Unternehmen der Fall, es werden zu viele geschrieben
+  * Klassifikation und Mailaufkommen analysieren → Zahlen dazu finden
+  * User suchen (nicht Noss) in Kombination mit den Zahlen (entweder Prof oder Stud je nach Betrachtungswinkel)
+  * Von ISO 9241 eher abgeraten
+
+**→ Zweitprüfer suchen, Anmeldung vorbereiten, Gliederung für nächsten Termin vorbereiten**
+
 ## 27.04.22: Ideensammlung
 
 ### Thema 1: Communication Hub
