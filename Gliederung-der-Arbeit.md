@@ -3,17 +3,24 @@
 1. Einleitung
    1. Kontext und Domäne
    2. Problemfeld und Folgen
-   3. Stakeholderanalyse
-   4. Forschungsfrage
-   5. Vorgehensweise
-2. Grundlagen
-   1. Standards und Technologien zum E-Mail Versand
-   2. Bezahlsysteme zur Schaffung von Vorteilen in Videospielen (Pay to win)
+   3. Forschungsfrage
+   4. Vorgehensweise
+2. Stakeholderanalyse
 3. Formulierung der Zielhierarchie
+4. Grundlagen
+   1. Standards und Technologien zum E-Mail Versand _(tbd: Prozessprobleme, die in der Technologie eigentlich gelöst sind anschauen)_
+       1. Bestehende Standards und Protokolle
+       1. De facto Standards 
+   2. Bezahlsysteme zur Schaffung von Vorteilen in Videospielen (Pay to win)
 4. Definition von Nutzeranforderungen
     1. Anforderungen von Absendern
     1. Anforderungen von Empfängern
 5. Recherche nach vergleichbaren Produkten und Forschungen
+    1. Produkt X
+    1. Produkt Y
+    1. Produkt Z
+    1. Ansatz A
+    1. Ansatz B
     1. Ableitung von USPs für das System
 1. Inhaltliche Konzeption des Systems
     1. Auswahl von Bezahl- und Tokensystem
@@ -26,7 +33,9 @@
         1. Datenmodell
         1. Komponentendiagramm
 1. Implementation eines Prototyps zum Bezahl- und Tokensystem
-    1. Dokumentation des Sourcecodes
+    1. Komponente A
+    1. Komponente B
+    1. Komponente C
 1. Evaluation des Prototyps
     1. Nutzerbefragung zum Bezahl- und Tokensystem
     1. Auswahl eines Bezahl- und Tokensystem 
