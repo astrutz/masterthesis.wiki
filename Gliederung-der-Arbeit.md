@@ -1,4 +1,4 @@
-# Pay2Mail - Entwicklung eines Systems zur transparenten Darstellung und absendergesteuerten Priorisierung von E-Mail Warteschlangen
+## Pay2Mail - Entwicklung eines Systems zur transparenten Darstellung und absendergesteuerten Priorisierung von E-Mail Warteschlangen
 
 1. Einleitung
    1. Kontext und Domäne
