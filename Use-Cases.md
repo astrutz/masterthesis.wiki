@@ -1,29 +1,4 @@
-## Use Case 1: Einsicht in das E-Mail Aufkommen eines Empfängers
-**Akteur(e)**: Absender einer E-Mail  
-**Vorbedingung(en)**: Der Empfänger hat Pay2Mail konfiguriert und nutzt es aktiv. 
-**Auslöser**: Nutzer ist interessiert an Tipps und Hilfen zur Vermeidung von Lebensmittelverschwendung  
-**Endzustand im Erfolgsfall**: Nutzer ist informierter und kann die vorgeschlagenen Tipps im Alltag umsetzen.  
-**Endzustand im Fehlerfall**: Nutzer findet keine Tipps, die er umsetzen kann/will.  
-
-### Normaler Ablauf:
-1. Nutzer öffnet die Anwendung.
-2. Nutzer wählt über die Startseite die Schaltfläche zu "Tipps und Informationen" aus.
-3. Nutzer sieht eine Liste von Informationen zur Lebensmittelverschwendung mit einem kurzen Beschreibungstext, sortiert nach Erstelldatum.
-4. Nutzer wählt eine für ihn interessante Information aus und erhält weitere Inhalte diesbezüglich angezeigt.
-5. Nutzer speichert Information auf dem eigenen Endgerät ab.
-
-### Erweiterungen:
-3a. Nutzer filtert oder sortiert die Liste nach bestimmten Faktoren, wie Autor, Stichworte, Kategorie oder Beliebtheit.  
-4a. Nutzer stimmt mit Ja/Nein über die Relevanz und den Nutzen der angezeigten Information ab, wodurch sich der Wert "Beliebtheit" der Information ändert.  
-5a. Nutzer teilt die Information mit weiteren Personen, beispielsweise über Messenger oder soziale Medien.  
-
-### Variationen:
-2'. Nutzer wählt "Tipps und Informationen" über ein Menü aus.
-
-
-***
-
-## Use Case 2: Priorisierung einer E-Mail
+## Use Case 1: Priorisierung einer E-Mail
 **Akteur(e)**: Absender einer E-Mail
 **Vorbedingung(en)**: Der Empfänger hat Pay2Mail konfiguriert und nutzt es aktiv.  
 **Auslöser**: Nutzer muss eine E-Mail versenden, die priorisiert bearbeitet werden soll.  
@@ -34,7 +9,7 @@
 1. Nutzer öffnet einen Mailclient seiner Wahl.
 2. Nutzer trägt den Empfänger der E-Mail ein.
 3. Nutzer erhält die Information zur möglichen Priorisierung.
-4. Nutzer öffnet die Oberfläche zur Priorisierung und zahlt/setzt einen Token.
+4. Nutzer öffnet die Oberfläche zur Priorisierung und zahlt Geld oder setzt einen Token.
 5. Nutzer erhält E-Mail Header zur Bestätigung der Zahlung.
 6. Nutzer setzt E-Mail Header und füllt die restlichen Felder aus.
 7. Nutzer versendet die E-Mail.
@@ -44,6 +19,30 @@
 
 ### Variationen:
 6'. Nutzer setzt den Header nicht selbst, stattdessen wird er automatisch ausgefüllt.
+
+***
+
+## Use Case 2: Einsicht in das E-Mail Aufkommen eines Empfängers
+**Akteur(e)**: Absender einer E-Mail  
+**Vorbedingung(en)**: Der Empfänger hat Pay2Mail konfiguriert und nutzt es aktiv. 
+**Auslöser**: Nutzer ist interessiert daran, wie lange er auf eine Antwort warten muss.
+**Endzustand im Erfolgsfall**: Nutzer kennt das E-Mail Aufkommen des Empfängers und kennt die potenzielle Bearbeitungszeit.  
+**Endzustand im Fehlerfall**: Nutzer kann die potentielle Bearbeitungszeit nicht ermitteln.  
+
+### Normaler Ablauf:
+1. Nutzer öffnet einen Mailclient seiner Wahl.
+2. Nutzer trägt den Empfänger der E-Mail ein.
+3. Nutzer erhält die Information zur möglichen Priorisierung.
+4. Nutzer öffnet die Oberfläche zur Priorisierung.
+5. Nutzer wählt die Auflistung des Aufkommens mit Bearbeitungszeit aus.
+6. Nutzer kann die Bearbeitungszeit je nach Gegenwert ablesen.
+7. Nutzer schließt die Oberfläche und den Mailclient.
+
+### Erweiterungen:
+6a. Nutzer zahlt Geld oder setzt einen Token, siehe ab Schritt 5 von Use Case 1. 
+
+### Variationen:
+5'. Nutzer sieht nicht die Bearbeitungszeit, sondern die Bearbeitungsleistung des Empfängers.
 
 
 ***
