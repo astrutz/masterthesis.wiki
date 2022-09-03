@@ -9,19 +9,19 @@
 3. Formulierung der Zielhierarchie
 4. Grundlagen
    1. Standards und Technologien zum E-Mail Versand _(tbd: Prozessprobleme, die in der Technologie eigentlich gelöst sind anschauen)_
-       1. Bestehende Standards und Protokolle
-       1. De facto Standards 
    2. Bezahlsysteme zur Schaffung von Vorteilen in Videospielen (Pay to win)
 4. Definition von Nutzeranforderungen
     1. Anforderungen von Absendern
     1. Anforderungen von Empfängern
 5. Recherche nach vergleichbaren Produkten und Forschungen
-    1. Produkt X
-    1. Produkt Y
-    1. Produkt Z
-    1. Ansatz A
-    1. Ansatz B
-    1. Ableitung von USPs für das System
+    1. E-Mail Headerfeld für Priorität
+    1. E-Mails manuell mit Gegenwert versehen
+        1. Online-Shops
+        1. Payment-Based Email
+    1. Ticketsysteme und Helpdesks
+    1. Regeln zur automatischen Triage
+        1. Intelligente Systeme zur Traige
+    1. Erkenntnisse für das zu entwickelnde System
 1. Inhaltliche Konzeption des Systems
     1. Auswahl von Bezahl- und Tokensystem
     1. Use Cases
