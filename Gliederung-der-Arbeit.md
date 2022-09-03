@@ -33,9 +33,8 @@
         1. Datenmodell
         1. Komponentendiagramm
 1. Implementation eines Prototyps zum Bezahl- und Tokensystem
-    1. Komponente A
-    1. Komponente B
-    1. Komponente C
+    1. Absender-relevantes Backend mit Beispieldaten
+    1. Vorläufiges Absender-Frontend
 1. Evaluation des Prototyps
     1. Nutzerbefragung zum Bezahl- und Tokensystem
     1. Auswahl eines Bezahl- und Tokensystem 
