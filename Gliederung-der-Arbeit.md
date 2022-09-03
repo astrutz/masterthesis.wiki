@@ -35,8 +35,9 @@
 1. Implementation eines Prototyps zum Bezahl- und Tokensystem
     1. Absender-relevantes Backend mit Beispieldaten
     1. Vorläufiges Absender-Frontend
-1. Evaluation des Prototyps
-    1. Nutzerbefragung zum Bezahl- und Tokensystem
+1. Nutzerbefragung zum Bezahl- und Tokensystem
+    1. Konzeption der Befragung
+    1. Ergebnisse der Befragung
     1. Auswahl eines Bezahl- und Tokensystem 
 1. Implementation des Systems
 1. Nutzerevaluation des System
