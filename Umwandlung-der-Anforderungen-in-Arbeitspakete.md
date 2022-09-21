@@ -1,4 +1,6 @@
-### Anforderungen von Absendern
+## Arbeitspakete
+
+### 1. Anforderungen von Absendern
 
 #### Einsicht des Nachrichtenaufkommens beim Empfänger
 
@@ -10,7 +12,7 @@
 
 #### Keine Verlangsamung des E-Mail Prozesses
 
-### Anforderungen von Empfängern
+### 2. Anforderungen von Empfängern
 
 #### Automatische Triage von E-Mails
 
@@ -20,10 +22,12 @@
 
 #### Abweichungen der automatischen Triage
 
-### Übergreifende Anforderungen
+### 3. Übergreifende Anforderungen
 
 #### Abweichungen der automatischen Triage
 
 #### Koexistenz zu bisherigen Kanälen
 
 #### Intuitive Nutzung
+
+## Arbeitspakete
