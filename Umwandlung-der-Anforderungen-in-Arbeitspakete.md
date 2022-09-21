@@ -2,32 +2,32 @@
 
 ### 1. Anforderungen von Absendern
 
-#### Einsicht des Nachrichtenaufkommens beim Empfänger
+#### 1.1 Einsicht des Nachrichtenaufkommens beim Empfänger
 
-#### Priorisierbarkeit von E-Mails mit Gegenwert
+#### 1.2 Priorisierbarkeit von E-Mails mit Gegenwert
 
-#### Technologisch unabhängige Nutzung
+#### 1.3 Technologisch unabhängige Nutzung
 
-#### Sicherheit der E-Mails und Zahlungen
+#### 1.4 Sicherheit der E-Mails und Zahlungen
 
-#### Keine Verlangsamung des E-Mail Prozesses
+#### 1.5 Keine Verlangsamung des E-Mail Prozesses
 
 ### 2. Anforderungen von Empfängern
 
-#### Automatische Triage von E-Mails
+#### 2.1 Automatische Triage von E-Mails
 
-#### Definition der Bearbeitungsleistung
+#### 2.2 Definition der Bearbeitungsleistung
 
-#### Integrität der E-Mails und Zahlungen
+#### 2.3 Integrität der E-Mails und Zahlungen
 
-#### Abweichungen der automatischen Triage
+#### 2.4 Abweichungen der automatischen Triage
 
 ### 3. Übergreifende Anforderungen
 
-#### Abweichungen der automatischen Triage
+#### 3.1 Abweichungen der automatischen Triage
 
-#### Koexistenz zu bisherigen Kanälen
+#### 3.2 Koexistenz zu bisherigen Kanälen
 
-#### Intuitive Nutzung
+#### 3.3 Intuitive Nutzung
 
 ## Arbeitspakete
