@@ -7,7 +7,7 @@
 1. Aufkommen anhand der E-Mails in der Datenbank anzeigen statt Demodaten
 1. 404 Seite anzeigen, wenn Empfänger nicht gefunden
 1. DB-Schema um IMAP Credentials erweitern, encrpyt nutzen für Nutzerdaten
-1. Job implementieren, der ungelesene E-Mails lädt und alte löscht
+1. Job implementieren, der ungelesene E-Mails lädt und alte löscht (Header Fields wird verworfen)
 
 ### 2. Priorisierung von E-Mails
 
