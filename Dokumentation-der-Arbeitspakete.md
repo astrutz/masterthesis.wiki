@@ -8,6 +8,7 @@
 1. 404 Seite anzeigen, wenn Empfänger nicht gefunden
 1. DB-Schema um IMAP Credentials erweitern, encrpyt nutzen für Nutzerdaten
 1. Job implementieren, der ungelesene E-Mails lädt und alte löscht (Header Fields wird verworfen)
+1. Value in Message zu Text ändern und Verknüpfung auflösen
 
 ### 2. Priorisierung von E-Mails
 
