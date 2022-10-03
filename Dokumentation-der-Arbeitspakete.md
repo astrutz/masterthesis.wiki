@@ -1,5 +1,6 @@
 ### 1. Einsicht in das Aufkommen
 
+Branchnamen in Github erwähnen/ggf. verlinken
 1. Übersichtsseite auf `/` zur Trennung von Absender und Empfänger 
 1. Erstellung des gesamten Datenbankschemas
 1. Abweichungen der `schema.db` von eigentlichem Datenmodell (im Text erklären)
