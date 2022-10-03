@@ -10,8 +10,8 @@
 1. Job implementieren, der ungelesene E-Mails lädt und alte löscht (Header Fields wird verworfen)
 1. Header Fields aus Datenbank löschen
 1. Value in Message zu Text ändern und Verknüpfung auflösen, danach in Job speichern
-1. **TODO: Job automatisch alle 15 Minuten schedulen**
-1. **TODO: Falls performant und machbar: Job für einzelne Empfänger starten, wenn `/capacities` aufgerufen wird**
+1. Job wird bei `/capacities` für jeden Empfänger einzeln aufgerufen
+1. **TODO: Ausblick auf Job Scheduling geben, um performanter zu sein (falls nötig)**
 
 ### 2. Priorisierung von E-Mails
 
