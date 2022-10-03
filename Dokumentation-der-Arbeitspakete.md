@@ -9,7 +9,7 @@
 1. DB-Schema um IMAP Credentials erweitern, encrpyt nutzen für Nutzerdaten
 1. Job implementieren, der ungelesene E-Mails lädt und alte löscht (Header Fields wird verworfen)
 1. Header Fields aus Datenbank löschen
-1. **TODO: Value in Message zu Text ändern und Verknüpfung auflösen, danach in Job speichern**
+1. Value in Message zu Text ändern und Verknüpfung auflösen, danach in Job speichern
 1. **TODO: Job automatisch alle 15 Minuten schedulen**
 1. **TODO: Falls performant und machbar: Job für einzelne Empfänger starten, wenn `/capacities` aufgerufen wird**
 
