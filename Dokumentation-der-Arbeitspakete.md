@@ -12,7 +12,7 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Header Fields aus Datenbank löschen
 1. Value in Message zu Text ändern und Verknüpfung auflösen, danach in Job speichern
 1. Job wird bei `/capacities` für jeden Empfänger einzeln aufgerufen
-1. **TODO: Ausblick auf Job Scheduling geben, um performanter zu sein (falls nötig)**
+1. Ausblick auf Job Scheduling geben, um performanter zu sein (falls nötig)
 
 ### 2. Priorisierung von E-Mails
 
