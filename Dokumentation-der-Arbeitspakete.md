@@ -16,6 +16,10 @@ Branchnamen in Github erwähnen/ggf. verlinken
 
 ### 2. Priorisierung von E-Mails
 
+1. Frontend erstellen mit Formular (an Message geknüpft)
+1. Erstellung der Message in DB
+1. Rückgabe des Gegenwert-Headers im Frontend
+
 ### 3. Automatische Triage
 
 ### 4. Zahlungsanbiieter
