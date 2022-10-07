@@ -16,7 +16,6 @@ Branchnamen in Github erwähnen/ggf. verlinken
 
 ### 2. Priorisierung von E-Mails
 
-#### Real
 1. `Message.with_value` zum Befüllen des Amounts
 1. Sortieren der Nachrichten nach Amount, gruppiert in "Tagespakete"
 1. Rendern der Tagespakete im Frontend
@@ -25,5 +24,3 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Rückgabe des Gegenwert-Headers im Frontend
 
 ### 3. Automatische Triage
-
-### 4. Zahlungsanbiieter
