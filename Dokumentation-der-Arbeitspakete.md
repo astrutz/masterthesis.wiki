@@ -16,16 +16,13 @@ Branchnamen in Github erwähnen/ggf. verlinken
 
 ### 2. Priorisierung von E-Mails
 
-#### Plan
-1. Priorisierungstabelle mit Echtdaten ersetzen
-1. Frontend erstellen mit Formular (an Message geknüpft)
-1. Erstellung der Message in DB
-1. Rückgabe des Gegenwert-Headers im Frontend
-
 #### Real
 1. `Message.with_value` zum Befüllen des Amounts
 1. Sortieren der Nachrichten nach Amount, gruppiert in "Tagespakete"
 1. Rendern der Tagespakete im Frontend
+1. Formular zur Erstellung im Frontend
+1. Erstellung der Message in DB
+1. Rückgabe des Gegenwert-Headers im Frontend
 
 ### 3. Automatische Triage
 
