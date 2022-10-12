@@ -24,3 +24,14 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Rückgabe des Gegenwert-Headers im Frontend
 
 ### 3. Automatische Triage
+
+1. Landingpage für Login/Registrierung
+1. Frontend für Registrierung
+1. Registrierung von User in der Datenbank inkl. Credentials und erster Jobausführung
+1. Frontend für Login
+1. Login-Mechanismus (siehe Rails Guide)
+1. Liste der E-Mails (nur bei erfolgreichem Login)
+1. Sortierung der E-Mails nach Priorität
+1. Anpassung der Traige um Special Rules (in separater Liste anzeigen)
+1. Öffnen von E-Mails im Frontend mit "Erledigung" - auf gelesen stellen und entfernen aus Frontend
+1. Speicherung der bisherigen Tagesleistung in der Datenbank (o.ä.)
