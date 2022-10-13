@@ -35,6 +35,6 @@ Branchnamen in Github erwähnen/ggf. verlinken
 
 #### todo
 1. Öffnen von E-Mails im Frontend mit "Erledigung" - auf gelesen stellen und entfernen aus Frontend
-1. Anpassung der Triage um Special Rules (in separater Liste anzeigen)
 1. Speicherung der bisherigen Tagesleistung in der Datenbank (o.ä.)
 1. Anzeige des Fälligkeitsdatums in der Liste
+1. Anpassung der Triage um Special Rules (in separater Liste anzeigen)
