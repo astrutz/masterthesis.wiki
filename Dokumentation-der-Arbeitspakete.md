@@ -30,6 +30,9 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Registrierung von User in der Datenbank inkl. Credentials und erster Jobausführung
 1. Frontend für Login
 1. Login-Mechanismus (siehe Rails Guide)
+
+#### todo
+
 1. Liste der E-Mails (nur bei erfolgreichem Login)
 1. Sortierung der E-Mails nach Priorität
 1. Anpassung der Traige um Special Rules (in separater Liste anzeigen)
