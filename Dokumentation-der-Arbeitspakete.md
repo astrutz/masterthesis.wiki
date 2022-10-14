@@ -32,9 +32,10 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Login-Mechanismus (siehe Rails Guide)
 1. Liste der E-Mails (nur bei erfolgreichem Login)
 1. Sortierung der E-Mails nach Priorität
+1. Detailseite für E-Mails
 
 #### todo
-1. Öffnen von E-Mails im Frontend mit "Erledigung" - auf gelesen stellen und entfernen aus Frontend
+1. "Erledigung" von E-Mails - auf gelesen stellen und entfernen aus Frontend
 1. Speicherung der bisherigen Tagesleistung in der Datenbank (o.ä.)
 1. Anzeige des Fälligkeitsdatums in der Liste
 1. Anpassung der Triage um Special Rules (in separater Liste anzeigen)
