@@ -36,8 +36,8 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Erledigung von E-Mails mit #destroy Action
 1. Auslagerung von Mail Calls in eigenes Service Object, Mail auf gelesen stellen und aus DB löschen
 1. Speicherung der bisherigen Tagesleistung in der Datenbank (o.ä.)
+1. Berechnung und Anzeige des Fälligkeitsdatums in der Liste
 
 #### todo
-1. Anzeige des Fälligkeitsdatums in der Liste
 1. Anpassung der Triage um Special Rules (in separater Liste anzeigen), evtl. als eigener Scope
 1. Bearbeitungsleistung setzen
