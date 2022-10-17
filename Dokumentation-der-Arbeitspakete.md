@@ -40,3 +40,4 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Speicherung der bisherigen Tagesleistung in der Datenbank (o.ä.)
 1. Anzeige des Fälligkeitsdatums in der Liste
 1. Anpassung der Triage um Special Rules (in separater Liste anzeigen)
+1. Bearbeitungsleistung setzen
