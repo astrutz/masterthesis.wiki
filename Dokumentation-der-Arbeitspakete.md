@@ -39,5 +39,6 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Berechnung und Anzeige des Fälligkeitsdatums in der Liste
 
 #### todo
+1. Bearbeitungsleistung und Sonderregeln setzen
 1. Anpassung der Triage um Special Rules (in separater Liste anzeigen), evtl. als eigener Scope
-1. Bearbeitungsleistung setzen
+
