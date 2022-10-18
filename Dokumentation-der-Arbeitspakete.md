@@ -40,5 +40,5 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Anpassung der Triage um Special Rules (in separater Liste anzeigen) als eigener Scope
 
 #### todo
-1. Bearbeitungsleistung und Sonderregeln setzen lassen durch Empfänger
+1. Bearbeitungsleistung (CHECK) und Sonderregeln setzen lassen durch Empfänger
 
