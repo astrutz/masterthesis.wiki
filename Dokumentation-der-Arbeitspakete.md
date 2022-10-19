@@ -38,7 +38,5 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Speicherung der bisherigen Tagesleistung in der Datenbank (o.ä.)
 1. Berechnung und Anzeige des Fälligkeitsdatums in der Liste
 1. Anpassung der Triage um Special Rules (in separater Liste anzeigen) als eigener Scope
-
-#### todo
-1. Bearbeitungsleistung (CHECK) und Sonderregeln setzen lassen durch Empfänger
+1. Bearbeitungsleistung und Sonderregeln setzen lassen durch Empfänger mit CRUD
 
