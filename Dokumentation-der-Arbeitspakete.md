@@ -28,13 +28,10 @@ Branchnamen in Github erwähnen/ggf. verlinken
 1. Landingpage für Login/Registrierung
 1. Frontend für Registrierung
 1. Registrierung von User in der Datenbank inkl. Credentials und erster Jobausführung
-----
 1. Frontend für Login
 1. Login-Mechanismus (siehe Rails Guide)
-----
 1. Liste der E-Mails (nur bei erfolgreichem Login)
 1. Sortierung der E-Mails nach Priorität
-----
 1. Detailseite für E-Mails
 1. Erledigung von E-Mails mit #destroy Action
 1. Auslagerung von Mail Calls in eigenes Service Object, Mail auf gelesen stellen und aus DB löschen
